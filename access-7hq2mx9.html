@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Go Up Method — Course</title>
+<style>
+:root{--bg:#0a0a0d;--panel:#14141a;--line:#26262f;--text:#f2f0ea;--muted:#a3a1a8;--gold:#f4c34d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+.top{position:sticky;top:0;z-index:5;background:rgba(10,10,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:900;letter-spacing:.04em;display:flex;align-items:center;gap:10px;font-size:15px}
+.logo svg{width:22px;height:22px}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:14px;max-width:55vw}
+.layout{max-width:1100px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+aside{position:sticky;top:70px;align-self:start;padding:34px 0}
+aside a{display:block;color:var(--muted);text-decoration:none;font-size:14px;padding:7px 10px;border-radius:8px}
+aside a:hover{background:var(--panel);color:var(--text)}
+aside a b{color:var(--gold);margin-right:6px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}aside{display:none}}
+@media(min-width:861px){select{display:none}}
+main{padding:40px 0 90px;max-width:720px}
+.lesson{padding:40px 0;border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.tag{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:10px 0 14px}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.15;letter-spacing:-.02em;font-weight:900;margin:8px 0 16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin-bottom:14px;color:#dcdad4}
+ul,ol{margin:0 0 16px 22px;color:#dcdad4}
+li{margin-bottom:7px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:18px 0}
+.box.gold{border-color:#4a3d16;background:#17140c}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.script{background:#101015;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:18px 22px;margin:14px 0 22px;font-size:15.5px;white-space:pre-line;color:#ece9e1}
+.copy{float:right;background:#221d0d;color:var(--gold);border:1px solid #4a3d16;border-radius:8px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;margin:-4px -8px 8px 10px}
+table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+code{background:#1d1d25;padding:2px 6px;border-radius:5px;font-size:.92em}
+.check li{list-style:none;margin-left:-22px;padding-left:28px;position:relative}
+.check li:before{content:"☐";position:absolute;left:0;color:var(--gold)}
+.next{display:inline-block;margin-top:8px;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="in">
+  <div class="logo"><svg viewBox="0 0 26 26"><path d="M3 22h5v-5h5v-5h5V7h5" stroke="#f4c34d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>THE GO UP METHOD</div>
+  <select onchange="location.hash=this.value">
+    <option value="start">Start here</option><option value="l1">1. Why they work</option><option value="l2">2. Script formula</option><option value="l3">3. Voiceover</option><option value="l4">4. Visuals</option><option value="l5">5. CapCut edit</option><option value="l6">6. Posting</option><option value="l7">7. Batching</option><option value="l8">8. Money</option><option value="checklist">Checklist</option>
+  </select>
+</div></div>
+
+<div class="layout">
+<aside>
+  <a href="#start"><b>→</b>Start here</a>
+  <a href="#l1"><b>1</b>Why these videos work</a>
+  <a href="#l2"><b>2</b>The script formula</a>
+  <a href="#l3"><b>3</b>The AI voiceover</a>
+  <a href="#l4"><b>4</b>Animated visuals</a>
+  <a href="#l5"><b>5</b>Editing in CapCut</a>
+  <a href="#l6"><b>6</b>Posting on TikTok</a>
+  <a href="#l7"><b>7</b>5 videos in 2 hours</a>
+  <a href="#l8"><b>8</b>Views into money</a>
+  <a href="#checklist"><b>✓</b>Daily checklist</a>
+</aside>
+
+<main>
+
+<section class="lesson" id="start" style="padding-top:0">
+  <div class="tag">Welcome</div>
+  <h1>Start here</h1>
+  <p>Bookmark this page now — it's your course. Work through it in order the first time. By the end of lesson 5 you'll have your first finished video.</p>
+  <div class="box gold">
+    <p><b>What you need</b></p>
+    <ul>
+      <li>A phone</li>
+      <li><b>CapCut</b> (free) — for editing</li>
+      <li><b>ElevenLabs</b> account — for the voice</li>
+      <li>A free AI image tool — Canva, ChatGPT or Microsoft Designer all work</li>
+      <li>A <b>TikTok</b> account dedicated to this niche</li>
+    </ul>
+  </div>
+  <p>Time for your first video: about 60–90 minutes. Once you've got the hang of it: 20–25 minutes each.</p>
+</section>
+
+<section class="lesson" id="l1">
+  <div class="tag">Lesson 1</div>
+  <h2>Why these videos work</h2>
+  <p>The “we could stay here, or we could go up” style works because it turns a vague feeling — <i>I know I could be doing more</i> — into a simple choice the viewer can picture. Every part of the video serves that choice.</p>
+  <h3>The five ingredients</h3>
+  <ol>
+    <li><b>A hook in the first two seconds.</b> One line that makes the viewer feel personally called out. If they swipe here, nothing else matters.</li>
+    <li><b>Contrast.</b> The comfortable life vs the climb. Low vs high. Dark vs light. Stay vs go. The visuals should show this too.</li>
+    <li><b>“You” and “we”.</b> The voice speaks directly to the viewer, never about other people in the abstract.</li>
+    <li><b>A calm, confident voice.</b> Not shouting. Not hype. Someone who's already made the choice and is inviting you along.</li>
+    <li><b>Music that rises.</b> Soft at the start, building to the final line. The music does half the emotional work.</li>
+  </ol>
+  <h3>Why the length matters</h3>
+  <p>Aim for <b>just over one minute</b> (65–75 seconds). Long enough to build emotion, and TikTok's Creator Rewards Program only pays on videos of at least one minute (lesson 8). Shorter videos can still grow the account, but your money videos should clear 60 seconds.</p>
+  <div class="box"><p><b>The golden rule:</b> make the viewer feel <i>seen</i>, then make them feel <i>capable</i>. Never make them feel stupid. Calling people “average” works only when you immediately give them the way out.</p></div>
+</section>
+
+<section class="lesson" id="l2">
+  <div class="tag">Lesson 2</div>
+  <h2>The Go Up script formula</h2>
+  <p>Every script has six beats. Target <b>170–190 words</b> — at a calm narrator pace that lands at about 65–75 seconds.</p>
+  <table>
+    <tr><th>Beat</th><th>What it does</th><th>Length</th></tr>
+    <tr><td><b>1. Hook</b></td><td>A line that stops the scroll and calls the viewer out</td><td>1–2 lines</td></tr>
+    <tr><td><b>2. Stay here</b></td><td>Paint the comfortable life in specific, familiar details</td><td>3–4 lines</td></tr>
+    <tr><td><b>3. Permission</b></td><td>“If you're happy with average, that's fine” — takes the pressure off and makes them lean in</td><td>2 lines</td></tr>
+    <tr><td><b>4. The cost</b></td><td>What staying actually costs them</td><td>2–3 lines</td></tr>
+    <tr><td><b>5. The climb</b></td><td>Be honest that going up is hard, and why it's worth it</td><td>4–5 lines</td></tr>
+    <tr><td><b>6. The choice</b></td><td>“We could stay here. Or we could go up.” End on a short, final line.</td><td>3 lines</td></tr>
+  </table>
+  <p>Write each sentence on its own line. Short lines = natural pauses in the voiceover = easier captions.</p>
+
+  <h3>Example script 1 — “The Stairs”</h3>
+  <div class="script"><button class="copy">Copy</button>Most people never find out what they were capable of.
+Not because they weren't good enough.
+Because they got comfortable.
+Look around. We could stay here.
+Same alarm. Same commute. Same Friday feeling that's gone by Sunday night.
+And honestly? That's fine.
+If you're happy living an average life, then live it. Nobody's going to blame you.
+But if something in you is bored of average…
+if you lie awake at night knowing there's more…
+then you already know the answer.
+Because nobody tells you this: staying here costs something too.
+It costs you the person you could have been.
+Going up is harder. It's quieter.
+It's early mornings while everyone else sleeps.
+It's saying no when everyone else says yes.
+Nobody claps for the first step. Or the tenth.
+But one day you'll look down…
+and you won't recognise where you started.
+So here's the choice.
+We could stay here.
+Or we could go up.
+I know which one I'm taking.</div>
+
+  <h3>Example script 2 — “Same Room”</h3>
+  <div class="script"><button class="copy">Copy</button>A year from now, you'll be in the same room. The only question is who walks in.
+Picture it.
+Same phone in your hand. Same scroll. Same “I'll start Monday.”
+The days blur. The weeks disappear.
+And somehow it's December again.
+If that life makes you happy, keep it. Seriously. There's no shame in comfortable.
+But you didn't stop on this video by accident.
+Part of you is tired of waiting.
+Here's the truth: time is going to pass either way.
+Three hundred and sixty-five days. You don't get to keep any of them.
+You only get to decide what they turn into.
+You could spend them exactly like this one.
+Or you could spend them building something.
+One hour a day. One skill. One step that nobody sees.
+It won't feel like much.
+Until it's everything.
+So when that year is up and you walk back into this room…
+who do you want it to be?
+We could stay here.
+Or we could go up.
+Your move.</div>
+
+  <h3>Example script 3 — “Two Versions”</h3>
+  <div class="script"><button class="copy">Copy</button>There are two versions of you. Only one of them gets to exist.
+The first one stays.
+Stays in the job they don't like.
+Stays in the plans they never start.
+Stays safe… and slowly stops dreaming.
+And if that's who you want to be, that's okay. Be them fully.
+But the second version…
+The second version is waiting for you to make a decision.
+They're up there right now.
+Stronger. Calmer. Free.
+And the only thing between you and them is a lot of ordinary days, done well.
+Not one big moment. Not luck.
+Just showing up when you don't feel like it.
+Again. And again. And again.
+Every choice you make today is a vote for one of them.
+The coffee and the scroll, or the work.
+The excuse, or the step.
+So look up.
+We could stay here.
+Or we could go up.
+They're waiting for you.</div>
+
+  <h3>30 hooks you can use</h3>
+  <ol>
+    <li>Most people never find out what they were capable of.</li>
+    <li>A year from now, you'll be in the same room. The only question is who walks in.</li>
+    <li>There are two versions of you. Only one of them gets to exist.</li>
+    <li>Nobody is coming to save you. And that's the best news you'll hear today.</li>
+    <li>If your life looks the same as last year, this is for you.</li>
+    <li>You're not lazy. You're comfortable. There's a difference.</li>
+    <li>The people you think are lucky just started before you.</li>
+    <li>Average is the most crowded place on earth.</li>
+    <li>You were not born to just pay bills and die.</li>
+    <li>Stop waiting for Monday. Monday isn't coming.</li>
+    <li>The hardest part isn't the climb. It's the first step.</li>
+    <li>Everyone wants the view. Nobody wants the stairs.</li>
+    <li>Comfort is the most expensive thing you'll ever own.</li>
+    <li>You already know what you need to do.</li>
+    <li>Your future self is watching you right now.</li>
+    <li>Ten years from now, this exact moment will matter.</li>
+    <li>The quiet years are where everything is built.</li>
+    <li>You don't need more motivation. You need a decision.</li>
+    <li>What if you're one year away from a completely different life?</li>
+    <li>The bottom is safe. That's exactly why nobody leaves.</li>
+    <li>If you feel behind, watch this until the end.</li>
+    <li>They'll laugh at the start. They'll ask how at the end.</li>
+    <li>Your 9 to 5 is someone else's dream. Make sure it's not your ceiling.</li>
+    <li>You can be comfortable or you can be free. Pick one.</li>
+    <li>Nobody remembers the person who almost started.</li>
+    <li>This is your sign to stop scrolling.</li>
+    <li>Look how far you've come. Now look how far you could go.</li>
+    <li>Some people grow up. Some people go up.</li>
+    <li>The version of you that makes it started on a day like today.</li>
+    <li>You're one decision away from a different life.</li>
+  </ol>
+  <div class="box"><p><b>Make your own:</b> take any hook, keep the six beats, and change the <i>details</i> in beat 2 (job, gym, money, relationships, phone habits). That's how you make 100 videos that feel fresh but stay on brand. Don't copy other creators' scripts word for word — write your own lines.</p></div>
+</section>
+
+<section class="lesson" id="l3">
+  <div class="tag">Lesson 3</div>
+  <h2>The AI voiceover in ElevenLabs</h2>
+  <h3>Pick the voice</h3>
+  <ol>
+    <li>Open ElevenLabs and go to the <b>Voice Library</b>.</li>
+    <li>Filter by <b>female</b> and search words like <code>narrator</code>, <code>confident</code>, <code>calm</code>, <code>storyteller</code>.</li>
+    <li>Preview each one with your hook line. You want low-to-mid pitch, warm, unhurried, slightly serious. Avoid anything bubbly or “advert” sounding.</li>
+    <li>Add the one you like to <b>My Voices</b>. Use the same voice for every video — the voice becomes your brand.</li>
+  </ol>
+  <div class="box"><p>Only use voices from the library or ones you've designed yourself. Never clone a real person's voice without their permission.</p></div>
+  <h3>Settings that sound human</h3>
+  <table>
+    <tr><th>Setting</th><th>Start at</th><th>Why</th></tr>
+    <tr><td>Stability</td><td>40–50%</td><td>Lower = more emotion and variation. Too low and it gets weird.</td></tr>
+    <tr><td>Similarity</td><td>~75%</td><td>Keeps it sounding like the chosen voice.</td></tr>
+    <tr><td>Style exaggeration</td><td>0–15%</td><td>A touch adds drama. More often sounds fake.</td></tr>
+    <tr><td>Speed</td><td>Slightly below normal</td><td>These videos breathe. Slower lands harder.</td></tr>
+  </table>
+  <p>Setting names change between versions — if yours look different, aim for the same idea: steady, emotional, unhurried.</p>
+  <h3>Pacing with punctuation</h3>
+  <ul>
+    <li><b>Full stops</b> give a short pause. Use lots of them.</li>
+    <li><b>Ellipses (…)</b> give a longer, thoughtful pause. Great before the big line.</li>
+    <li><b>New paragraphs</b> give the longest pause — put one before “We could stay here.”</li>
+    <li>If a word comes out wrong, re-generate just that line, or spell it how it sounds.</li>
+  </ul>
+  <p>Paste your script, generate, listen once all the way through, then download the <b>MP3</b> to your phone.</p>
+  <div class="box gold"><p><b>Credits and licence:</b> the free plan gives a monthly character allowance — each script is around 1,000 characters, so you get a handful of videos. Check ElevenLabs' current terms: at the time of writing the free plan doesn't cover commercial use, so if you're monetising your account, move to a paid plan.</p></div>
+</section>
+
+<section class="lesson" id="l4">
+  <div class="tag">Lesson 4</div>
+  <h2>Animated visuals</h2>
+  <p>The look: <b>one lone figure, simple shapes, dark background, one strong light source.</b> Consistency matters more than detail — viewers should recognise your video before they hear the voice.</p>
+  <h3>Your master prompt</h3>
+  <p>Use this in any AI image tool. Keep the style words identical every time and only change the <b>scene</b>.</p>
+  <div class="script"><button class="copy">Copy</button>Minimalist cinematic 3D illustration, a lone faceless figure [SCENE], dark navy and black background, single warm golden light source, soft volumetric light, high contrast, simple clean shapes, calm and epic mood, vertical 9:16, no text</div>
+  <h3>Scenes for each beat</h3>
+  <table>
+    <tr><th>Beat</th><th>[SCENE] to drop in</th></tr>
+    <tr><td>Hook</td><td>standing at the bottom of a huge staircase that disappears into light</td></tr>
+    <tr><td>Stay here</td><td>sitting alone on a sofa lit only by a phone screen in a grey room</td></tr>
+    <tr><td>Stay here</td><td>walking in a crowd of identical grey figures all going the same way</td></tr>
+    <tr><td>Permission</td><td>sitting on the first step, looking up</td></tr>
+    <tr><td>The cost</td><td>looking at a fading reflection of a stronger version of themselves</td></tr>
+    <tr><td>The climb</td><td>climbing steep glowing stairs alone at night</td></tr>
+    <tr><td>The climb</td><td>pushing up a mountain path through wind and snow</td></tr>
+    <tr><td>The choice</td><td>standing at a fork: one path flat and dark, one path rising into light</td></tr>
+    <tr><td>Final line</td><td>standing on a summit above the clouds at sunrise</td></tr>
+  </table>
+  <p>That's 9 images — about one every 7–8 seconds for a 70-second video. Save them all to one album on your phone.</p>
+  <h3>Making them move</h3>
+  <ul>
+    <li><b>Slow zoom:</b> in CapCut, use keyframes to go from 100% to about 115% across each clip. Instantly feels animated.</li>
+    <li><b>Pan:</b> on the climb shots, slowly move the image up or sideways so the figure seems to travel.</li>
+    <li><b>Overlays:</b> add a subtle dust, light-leak or particle overlay from CapCut's library at low opacity.</li>
+    <li><b>Image-to-video:</b> if your tool offers it, turn your best 2–3 images (the climb and the summit) into short moving clips. Keep the motion gentle.</li>
+  </ul>
+  <div class="box"><p>Don't use characters, logos or scenes from films, games or other creators' videos. Original visuals keep your account safe and eligible for rewards.</p></div>
+</section>
+
+<section class="lesson" id="l5">
+  <div class="tag">Lesson 5</div>
+  <h2>Editing in CapCut on your phone</h2>
+  <ol>
+    <li><b>New project</b> → select your 9 images in order → Add.</li>
+    <li><b>Ratio:</b> make sure it's 9:16.</li>
+    <li><b>Voice:</b> tap Audio → Sounds → <i>From device</i> (or import from Files) and add your ElevenLabs MP3.</li>
+    <li><b>Match images to the voice:</b> drag the end of each clip so it changes on the line it belongs to. Cut on a pause, never mid-word.</li>
+    <li><b>Motion:</b> add your keyframe zooms and pans (lesson 4).</li>
+    <li><b>Captions:</b> Text → <i>Auto captions</i>. Then fix any mistakes.</li>
+    <li><b>Style the captions:</b> bold sans-serif font, white, 1–3 words at a time, middle of the screen. Make the key words (<i>stay, go up, choice</i>) gold.</li>
+    <li><b>Music:</b> add an emotional, building instrumental from CapCut's library. Set its volume low (around 10–20%) so the voice is always clear. Try to time the music's rise with “We could stay here.”</li>
+    <li><b>Ending:</b> hold the final image for 1–2 seconds after the last word, then cut.</li>
+    <li><b>Export:</b> 1080p, 30fps.</li>
+  </ol>
+  <div class="box gold"><p><b>Save a template.</b> Once you've got your caption style and music levels right, duplicate this project for every new video and just swap the images and voice. That cuts editing to 10 minutes.</p></div>
+  <div class="box"><p>Music: only use tracks from CapCut's or TikTok's library that are cleared for use, or royalty-free music. Popular chart songs can get your video muted or blocked from rewards.</p></div>
+</section>
+
+<section class="lesson" id="l6">
+  <div class="tag">Lesson 6</div>
+  <h2>Posting on TikTok</h2>
+  <h3>Set up the account</h3>
+  <ul>
+    <li><b>Name:</b> short and on-theme. Your audience should know what the account is from the name.</li>
+    <li><b>Profile picture:</b> your figure from lesson 4, cropped close.</li>
+    <li><b>Bio:</b> one line promise, e.g. <i>“1 minute a day to choose the climb.”</i></li>
+    <li>Only post this style on this account. Mixing niches confuses the algorithm.</li>
+  </ul>
+  <h3>Every post</h3>
+  <ul>
+    <li><b>Caption:</b> repeat or tease the hook, plus a question to drive comments. e.g. <i>“Stay or go up? 👇”</i></li>
+    <li><b>Hashtags:</b> 3–5 that fit, e.g. <code>#motivation</code> <code>#mindset</code> <code>#discipline</code> <code>#selfimprovement</code></li>
+    <li><b>Cover:</b> pick the frame with the hook caption showing.</li>
+    <li><b>AI label:</b> turn on TikTok's AI-generated content label. It's TikTok's rule for AI content and protects your account.</li>
+  </ul>
+  <h3>How often</h3>
+  <p>Start with <b>1–2 a day</b> for 30 days. Consistency beats volume — a video every day for a month will teach you more than 10 in one day and then nothing.</p>
+  <h3>Read your stats (TikTok Studio)</h3>
+  <table>
+    <tr><th>If you see…</th><th>It means…</th><th>Fix</th></tr>
+    <tr><td>Most people leave in the first 2–3 seconds</td><td>Weak hook</td><td>New hook from the list, stronger first image</td></tr>
+    <tr><td>Big drop around the middle</td><td>Too slow</td><td>Cut a line from beat 2 or 5</td></tr>
+    <tr><td>Good watch time, few follows</td><td>No reason to come back</td><td>Keep the style identical so people know what they'll get</td></tr>
+    <tr><td>One video does far better</td><td>You found an angle</td><td>Make 3 more on the same theme with new wording</td></tr>
+  </table>
+</section>
+
+<section class="lesson" id="l7">
+  <div class="tag">Lesson 7</div>
+  <h2>Making 5 videos in 2 hours</h2>
+  <p>Do each step for all five videos before moving on. Switching tasks is what wastes time.</p>
+  <table>
+    <tr><th>Step</th><th>Time</th></tr>
+    <tr><td>Pick 5 hooks and write 5 scripts using the formula</td><td>35 min</td></tr>
+    <tr><td>Generate all 5 voiceovers in ElevenLabs</td><td>15 min</td></tr>
+    <tr><td>Generate all images (reuse your best ones across videos)</td><td>30 min</td></tr>
+    <tr><td>Edit all 5 from your CapCut template</td><td>35 min</td></tr>
+    <tr><td>Write captions, then schedule or post through the week</td><td>5 min</td></tr>
+  </table>
+  <p>Build a library: every good image you make goes into one album. After a few weeks you'll barely need to generate new ones.</p>
+</section>
+
+<section class="lesson" id="l8">
+  <div class="tag">Lesson 8</div>
+  <h2>Turning views into money</h2>
+  <h3>TikTok Creator Rewards Program</h3>
+  <p>TikTok pays creators for qualifying views. At the time of writing the main entry rules are:</p>
+  <ul>
+    <li>You're 18 or over and live in an eligible country (the UK is one)</li>
+    <li>At least 10,000 followers</li>
+    <li>At least 100,000 video views in the last 30 days</li>
+    <li>Videos must be original and at least 1 minute long to earn</li>
+  </ul>
+  <p>Apply in the app under <b>TikTok Studio → Creator Rewards Program</b> once you qualify. TikTok changes these rules, so always check the current ones in the app.</p>
+  <h3>Other ways to earn</h3>
+  <ul>
+    <li><b>Link in bio:</b> point viewers to your own product or offer once your account can show a link.</li>
+    <li><b>Brand deals:</b> once you have steady views, motivation, productivity and self-improvement brands pay for mentions.</li>
+    <li><b>TikTok LIVE and Shop:</b> TikTok runs these with their own rules — check what's open to your account.</li>
+  </ul>
+  <h3>What gets accounts held back</h3>
+  <ul>
+    <li>Reposting other people's videos or clips (counts as unoriginal)</li>
+    <li>Copyrighted music or film footage</li>
+    <li>Buying followers or views</li>
+    <li>Videos under a minute if you're counting on Rewards</li>
+    <li>Giving up after two weeks — most accounts take months, not days</li>
+  </ul>
+</section>
+
+<section class="lesson" id="checklist" style="border-bottom:0">
+  <div class="tag">Keep this open</div>
+  <h2>Daily video checklist</h2>
+  <ul class="check">
+    <li>Hook stops the scroll in under 2 seconds</li>
+    <li>Script follows the 6 beats, 170–190 words</li>
+    <li>Same voice and settings as always</li>
+    <li>9 images in your style, one per beat</li>
+    <li>Every image moves (zoom, pan or animation)</li>
+    <li>Captions bold, 1–3 words, key words in gold</li>
+    <li>Music low, rising into the final line</li>
+    <li>Video is over 60 seconds</li>
+    <li>Caption with a question + 3–5 hashtags</li>
+    <li>AI-generated label turned on</li>
+  </ul>
+  <p style="margin-top:28px">Stuck? Email <a href="mailto:liampikey22@gmail.com">liampikey22@gmail.com</a>.</p>
+  <p style="color:var(--muted);font-size:13px">© 2026 The Go Up Method. For your personal use — please don't share this page. Not affiliated with TikTok, ElevenLabs or CapCut. No earnings are promised.</p>
+</section>
+
+</main>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.parentElement.innerText.replace(/^Copy\s*/,'');
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}).catch(function(){b.textContent='Select & copy'})}
+  });
+});
+</script>
+</body>
+</html>
