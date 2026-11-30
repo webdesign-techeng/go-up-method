@@ -175,7 +175,7 @@ footer a{color:var(--gold)}
       <li>ElevenLabs and CapCut settings</li>
       <li>Daily posting checklist</li>
     </ul>
-    <a class="btn" id="buyBtn" href="#" style="width:100%">Buy now — £19</a>
+    <a class="btn" id="buyBtn" href="https://buy.stripe.com/28EdR80tc2mh4nv3sdgIo0r" style="width:100%">Buy now — £19</a>
     <p class="fine">Secure checkout by Stripe. You'll go straight to the course after paying.<br>Digital content: access starts as soon as you pay, so the 14-day cancellation right doesn't apply once you've accessed it.</p>
   </div>
 </div>
@@ -199,13 +199,6 @@ footer a{color:var(--gold)}
 </div>
 </footer>
 
-<script>
-// Replace with the Stripe Payment Link once it's created
-var STRIPE_LINK = "https://buy.stripe.com/28EdR80tc2mh4nv3sdgIo0r";
-document.getElementById('buyBtn').addEventListener('click', function(e){
-  if(!STRIPE_LINK){ e.preventDefault(); this.textContent = 'Checkout opening soon'; }
-  else { this.href = STRIPE_LINK; }
-});
-</script>
+
 </body>
 </html>
