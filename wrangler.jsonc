@@ -1,0 +1,19 @@
+{
+  "name": "go-up-method",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "go-up-method",
+      "database_id": "4ad048c6-8b97-4ef7-95ec-cc0d27c3876c"
+    }
+  ],
+  "rules": [
+    { "type": "Text", "globs": ["**/*.html"], "fallthrough": true }
+  ]
+}

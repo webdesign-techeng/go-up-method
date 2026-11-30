@@ -1,2 +1,0 @@
-User-agent: *
-Disallow: /access-7hq2mx9
